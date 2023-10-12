@@ -2,3 +2,4 @@
 
 - 2023-10-11: add security notes
 - 2023-10-12: add metadata generation script
+- 2023-10-12: refactor contract for gas efficiency

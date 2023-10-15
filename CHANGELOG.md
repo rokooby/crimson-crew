@@ -5,3 +5,4 @@
 - 2023-10-12: refactor contract for gas efficiency
 - 2023-10-14: add initial project scaffold
 - 2023-10-14: reduce contract size
+- 2023-10-15: configure hardhat network

@@ -7,3 +7,4 @@
 - 2023-10-14: reduce contract size
 - 2023-10-15: configure hardhat network
 - 2023-10-25: add .env.example
+- 2023-10-26: add pinata upload helper

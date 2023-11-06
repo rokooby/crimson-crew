@@ -10,3 +10,4 @@
 - 2023-10-26: add pinata upload helper
 - 2023-10-26: fix royalty calculation
 - 2023-11-06: add security notes
+- 2023-11-06: add opensea metadata fields

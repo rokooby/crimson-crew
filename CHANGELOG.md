@@ -13,3 +13,4 @@
 - 2023-11-06: add opensea metadata fields
 - 2023-11-07: update license headers
 - 2023-11-07: configure hardhat network
+- 2023-11-07: reduce contract size

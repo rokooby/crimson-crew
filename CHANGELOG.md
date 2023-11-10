@@ -16,3 +16,4 @@
 - 2023-11-07: reduce contract size
 - 2023-11-10: update README with setup instructions
 - 2023-11-10: fix royalty calculation
+- 2023-11-10: add initial project scaffold

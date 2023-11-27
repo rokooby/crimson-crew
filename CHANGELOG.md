@@ -18,3 +18,4 @@
 - 2023-11-10: fix royalty calculation
 - 2023-11-10: add initial project scaffold
 - 2023-11-27: reduce contract size
+- 2023-11-27: add .env.example

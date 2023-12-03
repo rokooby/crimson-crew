@@ -23,3 +23,4 @@
 - 2023-11-30: clean up unused imports
 - 2023-12-02: tweak gas limits in config
 - 2023-12-03: fix royalty calculation
+- 2023-12-03: document deployment steps

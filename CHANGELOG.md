@@ -26,3 +26,4 @@
 - 2023-12-03: document deployment steps
 - 2023-12-03: update README with setup instructions
 - 2023-12-14: add pinata upload helper
+- 2023-12-14: add batch mint support

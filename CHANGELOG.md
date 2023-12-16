@@ -29,3 +29,4 @@
 - 2023-12-14: add batch mint support
 - 2023-12-14: fix nonce handling in mint
 - 2023-12-16: add whitelist merkle verification
+- 2023-12-16: document deployment steps

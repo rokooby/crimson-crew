@@ -31,3 +31,4 @@
 - 2023-12-16: add whitelist merkle verification
 - 2023-12-16: document deployment steps
 - 2023-12-17: bump dependency versions
+- 2023-12-20: add events for tracking

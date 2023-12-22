@@ -34,3 +34,4 @@
 - 2023-12-20: add events for tracking
 - 2023-12-22: add tests for the allowlist
 - 2023-12-22: document deployment steps
+- 2023-12-22: add .env.example

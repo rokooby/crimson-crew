@@ -37,3 +37,4 @@
 - 2023-12-22: add .env.example
 - 2023-12-24: add initial project scaffold
 - 2023-12-24: add collection config
+- 2023-12-24: add .env.example

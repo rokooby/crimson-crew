@@ -40,3 +40,4 @@
 - 2023-12-24: add .env.example
 - 2024-01-01: add pinata upload helper
 - 2024-01-01: add pinata upload helper
+- 2024-01-01: add opensea metadata fields

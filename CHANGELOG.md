@@ -38,3 +38,4 @@
 - 2023-12-24: add initial project scaffold
 - 2023-12-24: add collection config
 - 2023-12-24: add .env.example
+- 2024-01-01: add pinata upload helper

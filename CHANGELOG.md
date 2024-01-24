@@ -44,3 +44,4 @@
 - 2024-01-02: update README with setup instructions
 - 2024-01-22: reduce contract size
 - 2024-01-24: update contract compiler
+- 2024-01-24: update license headers

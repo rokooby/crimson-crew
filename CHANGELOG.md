@@ -46,3 +46,4 @@
 - 2024-01-24: update contract compiler
 - 2024-01-24: update license headers
 - 2024-02-12: reduce contract size
+- 2024-02-13: add collection config

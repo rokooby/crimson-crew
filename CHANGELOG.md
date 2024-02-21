@@ -48,3 +48,4 @@
 - 2024-02-12: reduce contract size
 - 2024-02-13: add collection config
 - 2024-02-13: add frontend skeleton
+- 2024-02-21: add frontend skeleton

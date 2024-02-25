@@ -51,3 +51,4 @@
 - 2024-02-21: add frontend skeleton
 - 2024-02-21: refactor contract for gas efficiency
 - 2024-02-22: add whitelist merkle verification
+- 2024-02-25: add batch mint support

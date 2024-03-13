@@ -54,3 +54,4 @@
 - 2024-02-25: add batch mint support
 - 2024-02-25: fix nonce handling in mint
 - 2024-02-25: fix nonce handling in mint
+- 2024-03-13: add frontend skeleton

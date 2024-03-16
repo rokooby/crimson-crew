@@ -56,3 +56,4 @@
 - 2024-02-25: fix nonce handling in mint
 - 2024-03-13: add frontend skeleton
 - 2024-03-13: wire up wallet connect
+- 2024-03-16: add security notes

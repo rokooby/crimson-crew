@@ -57,3 +57,4 @@
 - 2024-03-13: add frontend skeleton
 - 2024-03-13: wire up wallet connect
 - 2024-03-16: add security notes
+- 2024-03-25: add batch mint support

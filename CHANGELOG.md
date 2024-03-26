@@ -59,3 +59,4 @@
 - 2024-03-16: add security notes
 - 2024-03-25: add batch mint support
 - 2024-03-26: fix nonce handling in mint
+- 2024-03-26: add CI workflow
